@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+streamlit
+openai   # Optional, for AI-generated insights
+scipy
+openpyxl
+pdfkit   # PDF generation
+jinja2  # For PDF templates
+xlsxwriter  # For PowerBI-ready Excel export
